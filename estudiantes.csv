@@ -1,0 +1,11 @@
+nombre,apellido,telefono,edad,correo,direccion,universidad,semestre,jornada,sexo
+Carlos,Gomez,3001234567,20,cgomez@mail.com,Calle 10 #5-20,Politecnico,3,Nocturna,M
+Laura,Martinez,3109876543,22,lmartinez@mail.com,Carrera 15 #8-40,Politecnico,5,Diurna,F
+Andres,Rodriguez,3201112233,19,arodriguez@mail.com,Av. 30 #12-10,Politecnico,2,Nocturna,M
+Valentina,Torres,3114445566,23,vtorres@mail.com,Calle 45 #20-30,Politecnico,7,Diurna,F
+Diego,Herrera,3007778899,21,dherrera@mail.com,Carrera 7 #3-15,Politecnico,4,Nocturna,M
+Camila,Lopez,3135559900,20,clopez@mail.com,Calle 80 #50-10,Politecnico,3,Diurna,F
+Sebastian,Vargas,3002223344,24,svargas@mail.com,Cra. 50 #25-60,Politecnico,8,Nocturna,M
+Isabella,Castro,3166667788,19,icastro@mail.com,Av. 19 #6-30,Politecnico,1,Diurna,F
+Felipe,Ramirez,3018889900,22,framirez@mail.com,Calle 26 #14-20,Politecnico,6,Nocturna,M
+Natalia,Moreno,3124441122,21,nmoreno@mail.com,Carrera 30 #40-50,Politecnico,5,Diurna,F
